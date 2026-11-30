@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-C1EVS12P.js"></script>
+  <script type="module" crossorigin src="./assets/index-C1EVS12P.js?v=pages-tutor"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-B__1qLsp.css">
 </head>
 <body>
@@ -48,18 +48,6 @@
       <h2>AI Tutor</h2>
       <p class="tutor-sub">Powered by Google Gemini. It watches what you do in the lab and asks guiding questions — it won't hand you the answer.</p>
       <div id="tutor-setup">
-        <label for="tutor-key">Gemini API key <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">get a free key</a></label>
-        <div class="key-row">
-          <input id="tutor-key" type="password" placeholder="AIza…" autocomplete="off">
-          <button id="tutor-save-key">Save</button>
-        </div>
-        <label for="tutor-model">Model</label>
-        <select id="tutor-model">
-          <option value="gemini-2.5-flash" selected>gemini-2.5-flash (fast, free tier)</option>
-          <option value="gemini-2.5-pro">gemini-2.5-pro (stronger)</option>
-          <option value="gemini-2.0-flash">gemini-2.0-flash</option>
-        </select>
-        <p class="tutor-note">The key is stored only in this browser (localStorage). No names or personal data are ever sent.</p>
         <button id="tutor-quiz" class="ai-hint-btn" type="button">Quiz me on this lab (5 questions)</button>
         <div class="practice-row">
           <select id="practice-topic">
